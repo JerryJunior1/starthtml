@@ -1,0 +1,67 @@
+body{
+    
+    background-size: cover;
+    background:linear-gradient(50deg,rgb(0, 255, 213),rgb(238, 255, 0));
+}
+
+html {
+    font-size: 20px;
+}
+
+
+.o{
+    position: sticky;
+    bottom: 10px;
+}
+
+div{
+    font-size: 20px;
+    background: linear-gradient(0deg,rgb(0, 255, 213),rgb(238, 255, 0));
+    border: 8px solid;
+    border-color: azure;
+    border-radius:12px;
+}
+
+p{
+    font-size: 1.5em;
+    position: sticky;
+    
+}
+
+span{
+    font-size: 1vh;
+}
+
+button{
+    box-shadow: 3px 9px 40px rgb(27, 27, 26);
+   background-color: rgb(255, 127, 180);
+   border: none;
+   padding:10px;
+   border-radius: 20px;
+   
+
+}
+a{
+    word-wrap: break-word;
+}
+
+.li{
+    border: 2px 3px 2px rebeccapurple;
+    width:400px;
+    height: 500px;
+    word-wrap: break-word;
+    clear: both;
+    
+}
+
+img{
+    float:right;
+  
+}
+
+.rigth{
+   
+    bottom: 20px;
+    position: relative;
+}
+
